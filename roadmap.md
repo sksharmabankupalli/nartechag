@@ -123,3 +123,8 @@
 ## AGRO 303 semester exam material
 - [x] Add the uploaded AGRO 303 course material PDF under Semester Exam Resources
 - [x] Verify the material shows in Semester VI with working View and Download links
+
+## VAC 202 PYQs material
+- [x] Verify the uploaded important-questions PDF against the VAC 202 course outline (Lectures 1–16)
+- [x] Add it under Semester IV → Agricultural Informatics and Artificial Intelligence → PYQs
+- [x] Verify the material shows with working View and Download links
